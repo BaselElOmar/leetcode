@@ -1,0 +1,4 @@
+C:\hackerman\hackerman-leetcode\leetcode1\obj\Debug\net9.0\Leetcode1.GeneratedMSBuildEditorConfig.editorconfig
+C:\hackerman\hackerman-leetcode\leetcode1\obj\Debug\net9.0\Leetcode1.AssemblyInfoInputs.cache
+C:\hackerman\hackerman-leetcode\leetcode1\obj\Debug\net9.0\Leetcode1.AssemblyInfo.cs
+C:\hackerman\hackerman-leetcode\leetcode1\obj\Debug\net9.0\Leetcode1.csproj.CoreCompileInputs.cache
